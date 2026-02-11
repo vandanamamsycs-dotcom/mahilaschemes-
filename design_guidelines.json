@@ -1,0 +1,142 @@
+{
+  "brand_identity": {
+    "name": "NariShakti (Example)",
+    "tone": "Empowering, Trustworthy, Accessible, Maternal, Simple",
+    "persona": "A helpful, knowledgeable elder sister (Didi) who guides you to your rights.",
+    "theme": "light",
+    "design_principles": [
+      "Voice First: Primary interaction is speech, text is secondary.",
+      "High Accessibility: 48px+ touch targets, high contrast, icon-heavy.",
+      "Cultural Resonance: Use colors and imagery that feel Indian and auspicious.",
+      "Trust through Clarity: No jargon, clear steps, official-looking but warm."
+    ]
+  },
+  "typography": {
+    "font_family_heading": "Manrope, sans-serif",
+    "font_family_body": "Inter, sans-serif",
+    "scaling": {
+      "h1": "text-4xl md:text-5xl font-bold tracking-tight",
+      "h2": "text-3xl md:text-4xl font-bold text-primary",
+      "h3": "text-2xl font-semibold text-foreground",
+      "body_lg": "text-lg leading-relaxed",
+      "body_base": "text-base leading-relaxed text-slate-700",
+      "label": "text-sm font-medium uppercase tracking-wider text-slate-500"
+    },
+    "accessibility_note": "Ensure 1.5x line height for body text. Use bold weights for key information."
+  },
+  "colors": {
+    "palette": {
+      "primary": {
+        "DEFAULT": "#1e3a8a",
+        "description": "Trustworthy Indigo - Official, Government, Reliable",
+        "foreground": "#ffffff"
+      },
+      "secondary": {
+        "DEFAULT": "#be123c",
+        "description": "Empowerment Rose/Maroon - Energy, Auspiciousness, Action",
+        "foreground": "#ffffff"
+      },
+      "accent": {
+        "DEFAULT": "#d97706",
+        "description": "Harvest Gold - Success, Money, Happiness",
+        "foreground": "#ffffff"
+      },
+      "background": {
+        "DEFAULT": "#fcfaf8",
+        "description": "Warm Paper/Cream - Approachable, not sterile",
+        "paper": "#ffffff"
+      },
+      "muted": {
+        "DEFAULT": "#f1f5f9",
+        "foreground": "#64748b"
+      },
+      "border": "#e2e8f0"
+    },
+    "usage": {
+      "buttons_primary": "bg-secondary hover:bg-secondary/90 text-white shadow-lg shadow-rose-900/20",
+      "buttons_secondary": "bg-white border-2 border-primary text-primary hover:bg-primary/5",
+      "voice_active": "animate-pulse bg-secondary shadow-xl shadow-rose-500/40"
+    }
+  },
+  "assets": {
+    "icons": {
+      "library": "lucide-react",
+      "style": "Stroke width 2px, rounded ends. Use heavily to support text.",
+      "usage": "Always pair text options with an icon (e.g., 'Education' + Book Icon)."
+    },
+    "images": {
+      "hero_main": {
+        "url": "https://images.unsplash.com/photo-1725477830947-fc3691eaaf72?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Indian woman confidently using mobile phone",
+        "placement": "Home Page Hero Section"
+      },
+      "category_health": {
+        "url": "https://images.unsplash.com/photo-1758654859751-7dfe0c8388a3?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Nurse tending to infant",
+        "placement": "Schemes Category: Health & Maternity"
+      },
+      "category_education": {
+        "url": "https://images.unsplash.com/photo-1573894998033-c0cef4ed722b?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Girls studying in classroom",
+        "placement": "Schemes Category: Education"
+      },
+      "category_livelihood": {
+        "url": "https://images.unsplash.com/photo-1739109136649-8ebdddc2a6c9?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Woman working on sewing machine",
+        "placement": "Schemes Category: Business & Loans"
+      },
+      "category_pension": {
+        "url": "https://images.unsplash.com/photo-1590905707155-17c680dd7867?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Elderly woman smiling",
+        "placement": "Schemes Category: Pension & Old Age"
+      },
+      "category_agriculture": {
+        "url": "https://images.unsplash.com/photo-1622182605529-ee049ded8c82?crop=entropy&cs=srgb&fm=jpg&q=85",
+        "alt": "Woman farmer in field",
+        "placement": "Schemes Category: Agriculture"
+      }
+    }
+  },
+  "layout_strategies": {
+    "container": "max-w-7xl mx-auto px-4 sm:px-6 lg:px-8",
+    "section_spacing": "py-12 md:py-20",
+    "card_grid": "grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6",
+    "bento_grid": "Not recommended for this audience. Use linear, clear grids.",
+    "mobile_first": "Stack everything on mobile. Touch targets must be separated by at least 16px."
+  },
+  "components": {
+    "voice_input_fab": {
+      "description": "Floating Action Button or Central Hero Button for Voice Command",
+      "style": "rounded-full w-16 h-16 or w-20 h-20 bg-secondary flex items-center justify-center shadow-2xl z-50 fixed bottom-8 right-8 md:static md:w-auto md:h-auto md:px-8 md:py-4 md:rounded-xl",
+      "animation": "animate-pulse when listening. Ring waves effect."
+    },
+    "scheme_card": {
+      "style": "bg-white rounded-xl border border-slate-200 shadow-sm hover:shadow-md transition-shadow overflow-hidden",
+      "elements": [
+        "Image at top (h-48, object-cover)",
+        "Title (Bold, Primary Color)",
+        "Benefits Tag (Green bg, Dark Green text)",
+        "Match Score (Circular progress or Badge)",
+        "Audio Button (Small icon to read details)"
+      ]
+    },
+    "guided_form": {
+      "style": "Single column, centered. One question per screen logic preferred.",
+      "input_style": "Big clickable cards for options (Radio buttons hidden, entire card is clickable).",
+      "navigation": "Big 'Next' and 'Back' buttons. Progress bar at top."
+    }
+  },
+  "motion": {
+    "micro_interactions": "Button press scale-down (0.98). Toggle switches smooth slide.",
+    "page_transitions": "Fade in/out. No complex 3D transforms.",
+    "voice_feedback": "Visual waveform or pulsing rings when user is speaking."
+  },
+  "universal_guidelines": [
+    "NEVER use generic gradients. Use solid, warm colors or soft, paper-like textures.",
+    "ALWAYS include 'aria-label' and 'role' attributes. This is a welfare app, accessibility is law.",
+    "Buttons must look like buttons. No flat text links for primary actions.",
+    "Language Toggle must be prominent (Top Right).",
+    "Use 'sonner' for success/error toasts (e.g., 'Form Submitted Successfully').",
+    "Interactive elements must have `data-testid`."
+  ]
+}
